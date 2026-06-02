@@ -8,6 +8,9 @@ Vanilla fish (Cod, Salmon, Tropical Fish, Pufferfish) can still appear in the mi
 
 ## Species List
 
+<details>
+<summary>Spoiler: Species sizes and standard deviations</summary>
+
 | Item | Avg Size (Common) | Std Dev | Notes |
 |---|---|---|---|
 | Bluegill | 50 cm | 15 cm | Default size |
@@ -33,6 +36,8 @@ Vanilla fish (Cod, Salmon, Tropical Fish, Pufferfish) can still appear in the mi
 | Frozen Giant Manta Ray | 80 cm | 15 cm | Icy variant |
 | Ocean Sunfish | 90 cm | 20 cm | Largest fish |
 
+</details>
+
 ---
 
 ## Pile of Fish
@@ -43,7 +48,10 @@ The **Pile of Fish** is a bundle-type item that can hold multiple fish in a sing
 
 ## Loot Weights
 
-Inside the minigame's fish reward pool, Fishtastic fish each have a base weight of **10** (plus any species-specific bonus). For reference, vanilla fish weights are:
+Inside the minigame's fish reward pool, Fishtastic fish each have a base weight of **10** (plus any species-specific bonus). Vanilla fish have higher base weights, so they appear more frequently than any single Fishtastic species — but collectively Fishtastic species make up a significant portion of catches.
+
+<details>
+<summary>Spoiler: Vanilla fish weights</summary>
 
 | Vanilla Fish | Weight |
 |---|---|
@@ -52,7 +60,7 @@ Inside the minigame's fish reward pool, Fishtastic fish each have a base weight 
 | Tropical Fish | 50 |
 | Pufferfish | 25 |
 
-This means vanilla fish appear far more frequently than any single Fishtastic species, but collectively Fishtastic species make up a significant portion of catches, especially as the pool grows.
+</details>
 
 ---
 

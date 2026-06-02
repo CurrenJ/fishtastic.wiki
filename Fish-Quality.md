@@ -6,6 +6,11 @@ Every fish caught through the Fishtastic minigame is assigned a **quality tier**
 
 ## Quality Tiers
 
+There are five quality tiers: **Common** (gray), **Uncommon** (green), **Rare** (blue), **Epic** (purple), and **Legendary** (gold). Weights are fixed and do not change with Luck.
+
+<details>
+<summary>Spoiler: Exact drop weights and chances</summary>
+
 | Tier | Color | Drop Weight | Approx. Chance |
 |---|---|---|---|
 | Common | Gray | 6400 | ~63.9% |
@@ -14,13 +19,18 @@ Every fish caught through the Fishtastic minigame is assigned a **quality tier**
 | Epic | Purple | 250 | ~2.5% |
 | Legendary | Gold | 100 | ~1.0% |
 
-Total weight: 10,000. Weights are fixed — they do not change with Luck.
+Total weight: 10,000.
+
+</details>
 
 ---
 
 ## Quality and Size
 
-Each quality tier applies a modifier to the fish's Gaussian size distribution:
+Each quality tier applies a modifier to the fish's Gaussian size distribution — higher tiers push the mean further up. So a Common Bluegill averages 50 cm while a Legendary Bluegill averages ~125 cm and is drawn from a wider distribution.
+
+<details>
+<summary>Spoiler: Exact size modifiers per quality tier</summary>
 
 | Quality | Mean size bonus | Mean multiplier |
 |---|---|---|
@@ -30,7 +40,7 @@ Each quality tier applies a modifier to the fish's Gaussian size distribution:
 | Epic | +45 cm | ×1.3 |
 | Legendary | +75 cm | ×1.5 |
 
-So a Common Bluegill averages 50 cm while a Legendary Bluegill averages ~125 cm and is drawn from a wider distribution.
+</details>
 
 ---
 
