@@ -74,17 +74,29 @@ Once you catch a target, its actual reward item is revealed before the success a
 
 ## Session Details
 
-- Sessions can have **1–5 targets** (Gaussian-distributed around 2).
-- Each target's difficulty (target movement speed) is randomly chosen from a set of presets, scaled by a difficulty modifier.
-- The server generates all loot **before** the minigame starts. Client-side play cannot manipulate which items drop.
+- Sessions have **1–5 targets** (Gaussian-distributed, default mean of 2). Worms bait shifts the mean to 3.
+- Target difficulty (movement speed) is randomly chosen from presets and scaled by a difficulty modifier.
+- The server generates all loot **before** the minigame starts. Client play cannot affect which items drop.
 - The server validates catch time — sessions completed in under 1 second are flagged in the log.
 - Sessions expire after **5 minutes** (6000 ticks) of inactivity.
-- Only one session per player at a time.
+- Only one active session per player at a time.
 
 ---
 
 ## Rewards
 
-At session end, the server awards caught items directly to your inventory (or drops them at your feet if full). Each fish catch is also recorded to the persistent leaderboard database.
+At session end, the server awards caught items directly to your inventory (or drops them at your feet if full). Each fish catch is also recorded to the persistent leaderboard database. One piece of bait is consumed if at least one item was rewarded.
 
-Vanilla Luck enchantments on your rod influence the treasure loot pool the server samples from.
+### What Influences the Loot Pool
+
+The server samples the loot pool at bite time using the following inputs:
+
+| Factor | Effect |
+|---|---|
+| **Bait type** | Shifts vanilla vs. mod fish weights, treasure chance, target count, quality bias |
+| **Biome** (hook position) | Per-species weight multipliers based on habitat |
+| **Time of day** | Per-species weight multipliers (dawn, day, dusk, night) |
+| **Weather** | Per-species weight multipliers (clear, rain, thunder) |
+| **Luck enchantment** | Added to the treasure loot table luck parameter |
+
+See [Bait](Bait) for full details on each factor and the formula used.

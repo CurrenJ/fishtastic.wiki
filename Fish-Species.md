@@ -1,42 +1,80 @@
 # Fish Species
 
-Fishtastic adds 20+ new fish species. Each has a base **mean size** and **standard deviation** that determine how large they typically are at Common quality. Higher quality tiers shift the mean further up (see [Fish Quality](Fish-Quality)).
+Fishtastic adds 18 catchable fish species. Each has a data-driven **profile** that defines its base weight in the loot pool, mean/standard deviation for size rolls, and environmental multipliers for biome, time of day, and weather.
 
-Vanilla fish (Cod, Salmon, Tropical Fish, Pufferfish) can still appear in the minigame loot pool — they have higher base weights than Fishtastic fish.
+Vanilla fish (Cod, Salmon, Tropical Fish, Pufferfish) can still appear in the minigame loot pool. By default they have higher base weights, so they are more common than any single Fishtastic species — but bait can shift this dramatically (see [Bait](Bait)).
 
 ---
 
-## Species List
+## Normal Species
+
+These fish appear when using **Worms** or **Gummy Worms** (or no bait).
 
 <details>
-<summary>Spoiler: Species sizes and standard deviations</summary>
+<summary>Spoiler: Species, sizes, and environmental hints</summary>
 
-| Item | Avg Size (Common) | Std Dev | Notes |
-|---|---|---|---|
-| Bluegill | 50 cm | 15 cm | Default size |
-| Lizardfish | 50 cm | 15 cm | Default size |
-| Parrotfish | 50 cm | 15 cm | Default size |
-| Rainfordia | 50 cm | 15 cm | Default size |
-| Shrimp | 25 cm | 5 cm | Small critter |
-| Fried Shrimp | 25 cm | 5 cm | Cooked variant |
-| Worms | 35 cm | 5 cm | Bait-type item |
-| Gummy Worms | 35 cm | 5 cm | Candy variant |
-| Neon Tetra | 30 cm | 5 cm | Tiny schooling fish |
-| Blazed Grub | 30 cm | 10 cm | Fantasy variant |
-| Garden Eel | 35 cm | 10 cm | Burrowing eel |
-| Portuguese Man O' War | 40 cm | 10 cm | Jellyfish-type |
-| Royal Garden Eel | 40 cm | 10 cm | Rarer eel |
-| Starfish | 40 cm | 10 cm | Sea creature |
-| Acute Iaspis | 45 cm | 15 cm | Fantasy fish |
-| Molten Moorish Idol | 55 cm | 10 cm | Fire variant |
-| Moorish Idol | 55 cm | 15 cm | Tropical fish |
-| Longnose Gar | 70 cm | 15 cm | Large freshwater |
-| Northern Pike | 70 cm | 15 cm | Large predator |
-| Giant Manta Ray | 75 cm | 15 cm | Massive ray |
-| Frozen Giant Manta Ray | 80 cm | 15 cm | Icy variant |
-| Ocean Sunfish | 90 cm | 20 cm | Largest fish |
+| Species | Base Weight | Avg Size | Std Dev | Best Conditions |
+|---|---|---|---|---|
+| Shrimp | 15 | 25 cm | 5 cm | Ocean biomes |
+| Neon Tetra | 15 | 30 cm | 5 cm | Rivers / jungles, daytime |
+| Bluegill | 15 | 30 cm | 8 cm | Rivers, daytime |
+| Garden Eel | 10 | 35 cm | 10 cm | Ocean, daytime |
+| Parrotfish | 10 | 50 cm | 15 cm | Ocean, daytime |
+| Rainfordia | 8 | 50 cm | 15 cm | Jungle + rain |
+| Lizardfish | 12 | 50 cm | 15 cm | Ocean |
+| Moorish Idol | 8 | 55 cm | 15 cm | Ocean, daytime |
+| Royal Garden Eel | 7 | 40 cm | 10 cm | Ocean, dawn / dusk |
+| Starfish | 10 | 40 cm | 10 cm | Ocean, night / dusk |
 
 </details>
+
+---
+
+## Exotic Species
+
+These fish have lower base weights and specific environmental requirements. They form the exclusive pool when using **Blazed Grub** bait.
+
+<details>
+<summary>Spoiler: Exotic species, sizes, and environmental hints</summary>
+
+| Species | Base Weight | Avg Size | Std Dev | Best Conditions |
+|---|---|---|---|---|
+| Portuguese Man O' War | 5 | 40 cm | 10 cm | Ocean + night + rain/thunder |
+| Molten Moorish Idol | 5 | 55 cm | 10 cm | Night + thunderstorm (×4) |
+| Longnose Gar | 7 | 70 cm | 15 cm | Rivers, night / dawn |
+| Northern Pike | 7 | 70 cm | 15 cm | Rivers, dawn / dusk |
+| Giant Manta Ray | 5 | 75 cm | 15 cm | Ocean, dawn / day |
+| Frozen Giant Manta Ray | 5 | 80 cm | 15 cm | Any, night + rain |
+| Ocean Sunfish | 3 | 90 cm | 20 cm | Ocean, daytime (rarest) |
+
+</details>
+
+---
+
+## Vanilla Fish (In-Pool Weights)
+
+Vanilla fish remain in the pool at high base weights, so they are common when using no bait or Worms.
+
+| Vanilla Fish | Weight |
+|---|---|
+| Cod | 200 |
+| Salmon | 200 |
+| Tropical Fish | 50 |
+| Pufferfish | 25 |
+
+Using **Gummy Worms** applies a ×0.2 multiplier to all vanilla fish weights, pushing them into the background.
+
+---
+
+## Data-Driven Sizes and Weights
+
+Sizes, base weights, and all environmental multipliers are defined in JSON files at:
+
+```
+data/fishtastic/fish_profile/<species_name>.json
+```
+
+Pack authors can override any species' profile without touching code. See [Bait](Bait) for the full schema and the `/fishprofile` command for inspecting profiles in-game.
 
 ---
 
@@ -46,24 +84,6 @@ The **Pile of Fish** is a bundle-type item that can hold multiple fish in a sing
 
 ---
 
-## Loot Weights
-
-Inside the minigame's fish reward pool, Fishtastic fish each have a base weight of **10** (plus any species-specific bonus). Vanilla fish have higher base weights, so they appear more frequently than any single Fishtastic species — but collectively Fishtastic species make up a significant portion of catches.
-
-<details>
-<summary>Spoiler: Vanilla fish weights</summary>
-
-| Vanilla Fish | Weight |
-|---|---|
-| Cod | 200 |
-| Salmon | 200 |
-| Tropical Fish | 50 |
-| Pufferfish | 25 |
-
-</details>
-
----
-
 ## Fish Tank Size Requirements
 
-Items with a size **above 100 cm** cannot be placed into a single-block fish tank. You need a tank arrangement that is at least **3 blocks wide and 3 blocks tall** (connected horizontally and vertically). Large species like Giant Manta Ray and Ocean Sunfish will almost always require this at Epic or Legendary quality.
+Items with a size **above 100 cm** cannot be placed into a single-block fish tank. You need a tank arrangement at least **3 blocks wide and 3 blocks tall**. Large exotic species like Giant Manta Ray and Ocean Sunfish will often exceed this at Epic or Legendary quality.
