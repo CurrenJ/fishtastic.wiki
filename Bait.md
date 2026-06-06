@@ -1,6 +1,6 @@
 # Bait
 
-Loading bait into a **Copper Fishing Rod** changes what you catch and how the fishing session plays out. Without bait the rod still works, but vanilla fish dominate the pool and you get no bonuses.
+Loading bait into a **Copper Fishing Rod** changes what you catch and how the fishing session plays out. Without bait the rod still works — vanilla fish dominate the pool (~95% of catches) and mod fish are rare finds (~5%). Bait shifts those odds and unlocks additional bonuses.
 
 ---
 
@@ -25,7 +25,7 @@ There are three baits, each tuned for a different style of play:
 ### Worms
 *Crafted from dirt/soil materials.*
 
-The volume bait. Loads up each session with more targets on average, so you'll catch more items per cast — but the pool is dominated by vanilla fish. Mod fish appear only rarely, making worms a good everyday option when you just want to fill a bucket fast.
+The volume bait. Loads up each session with more targets on average, so you'll catch more items per cast. Mod fish appear at a noticeably higher rate than bare-hook fishing (~15% of catches vs ~5% with no bait), making worms a solid stepping-stone before you unlock Gummy Worms.
 
 | Property | Value |
 |---|---|
@@ -33,13 +33,13 @@ The volume bait. Loads up each session with more targets on average, so you'll c
 | Treasure chance | 10% |
 | Target count bonus | +1 (mean of 3 instead of 2) |
 | Vanilla fish weight | ×1.0 |
-| Mod fish weight | ×0.08 |
+| Mod fish weight | ×0.6 |
 | Quality bias | none |
 
 ### Gummy Worms
 *Crafted from sugar / candy materials.*
 
-The mod fish unlock bait. Slashes vanilla fish weights and dramatically boosts mod fish weights — mod fish will make up ~88% of your fish catches instead of ~30%. Also shifts the quality distribution toward higher tiers, so you'll see more Rare, Epic, and Legendary fish when using gummy worms.
+The mod fish unlock bait. Slashes vanilla fish weights and dramatically boosts mod fish weights — mod fish will make up ~78% of your catches instead of ~5% with no bait. Also shifts the quality distribution toward higher tiers, so you'll see more Rare, Epic, and Legendary fish when using gummy worms.
 
 | Property | Value |
 |---|---|
