@@ -11,20 +11,20 @@ Vanilla fish (Cod, Salmon, Tropical Fish, Pufferfish) can still appear in the mi
 These fish appear when using **Worms** or **Gummy Worms** (or no bait).
 
 <details>
-<summary>Spoiler: Species, sizes, and environmental hints</summary>
+<summary>Spoiler: Species, sizes, environmental hints, and temperament</summary>
 
-| Species | Base Weight | Avg Size | Std Dev | Best Conditions |
-|---|---|---|---|---|
-| Shrimp | 15 | 25 cm | 5 cm | Ocean biomes |
-| Neon Tetra | 15 | 30 cm | 5 cm | Rivers / jungles, daytime |
-| Bluegill | 15 | 30 cm | 8 cm | Rivers, daytime |
-| Garden Eel | 10 | 35 cm | 10 cm | Ocean, daytime |
-| Parrotfish | 10 | 50 cm | 15 cm | Ocean, daytime |
-| Rainfordia | 8 | 50 cm | 15 cm | Jungle + rain |
-| Lizardfish | 12 | 50 cm | 15 cm | Ocean |
-| Moorish Idol | 8 | 55 cm | 15 cm | Ocean, daytime |
-| Royal Garden Eel | 7 | 40 cm | 10 cm | Ocean, dawn / dusk |
-| Starfish | 10 | 40 cm | 10 cm | Ocean, night / dusk |
+| Species | Base Weight | Avg Size | Std Dev | Best Conditions | Temperament |
+|---|---|---|---|---|---|
+| Shrimp | 15 | 25 cm | 5 cm | Ocean biomes | Docile |
+| Neon Tetra | 15 | 30 cm | 5 cm | Rivers / jungles, daytime | Skittish |
+| Bluegill | 15 | 30 cm | 8 cm | Rivers, daytime | Docile |
+| Garden Eel | 10 | 35 cm | 10 cm | Ocean, daytime | Skittish |
+| Parrotfish | 10 | 50 cm | 15 cm | Ocean, daytime | Skittish |
+| Rainfordia | 8 | 50 cm | 15 cm | Jungle + rain | Wily |
+| Lizardfish | 12 | 50 cm | 15 cm | Ocean | Wily |
+| Moorish Idol | 8 | 55 cm | 15 cm | Ocean, daytime | Skittish |
+| Royal Garden Eel | 7 | 40 cm | 10 cm | Ocean, dawn / dusk | Wily |
+| Starfish | 10 | 40 cm | 10 cm | Ocean, night / dusk | Docile |
 
 </details>
 
@@ -35,17 +35,17 @@ These fish appear when using **Worms** or **Gummy Worms** (or no bait).
 These fish have lower base weights and specific environmental requirements. They form the exclusive pool when using **Blazed Grub** bait.
 
 <details>
-<summary>Spoiler: Exotic species, sizes, and environmental hints</summary>
+<summary>Spoiler: Exotic species, sizes, environmental hints, and temperament</summary>
 
-| Species | Base Weight | Avg Size | Std Dev | Best Conditions |
-|---|---|---|---|---|
-| Portuguese Man O' War | 5 | 40 cm | 10 cm | Ocean + night + rain/thunder |
-| Molten Moorish Idol | 5 | 55 cm | 10 cm | Night + thunderstorm (×4) |
-| Longnose Gar | 7 | 70 cm | 15 cm | Rivers, night / dawn |
-| Northern Pike | 7 | 70 cm | 15 cm | Rivers, dawn / dusk |
-| Giant Manta Ray | 5 | 75 cm | 15 cm | Ocean, dawn / day |
-| Frozen Giant Manta Ray | 5 | 80 cm | 15 cm | Any, night + rain |
-| Ocean Sunfish | 3 | 90 cm | 20 cm | Ocean, daytime (rarest) |
+| Species | Base Weight | Avg Size | Std Dev | Best Conditions | Temperament |
+|---|---|---|---|---|---|
+| Portuguese Man O' War | 5 | 40 cm | 10 cm | Ocean + night + rain/thunder | Erratic |
+| Molten Moorish Idol | 5 | 55 cm | 10 cm | Night + thunderstorm (×4) | Erratic |
+| Longnose Gar | 7 | 70 cm | 15 cm | Rivers, night / dawn | Aggressive |
+| Northern Pike | 7 | 70 cm | 15 cm | Rivers, dawn / dusk | Aggressive |
+| Giant Manta Ray | 5 | 75 cm | 15 cm | Ocean, dawn / day | Wily |
+| Frozen Giant Manta Ray | 5 | 80 cm | 15 cm | Any, night + rain | Erratic |
+| Ocean Sunfish | 3 | 90 cm | 20 cm | Ocean, daytime (rarest) | Docile |
 
 </details>
 
@@ -74,7 +74,7 @@ Sizes, base weights, and all environmental multipliers are defined in JSON files
 data/fishtastic/fish_profile/<species_name>.json
 ```
 
-Pack authors can override any species' profile without touching code. See [Bait](Bait) for the full schema and the `/fishprofile` command for inspecting profiles in-game.
+Pack authors can override any species' profile without touching code. The `"temperament"` field in each profile is an optional reference to a temperament registry entry (`data/fishtastic/fishtastic/temperament/<name>.json`), which defines the difficulty range and movement pattern pool for that species in the fishing minigame. See [Bait](Bait) for the full schema and the `/fishprofile` command for inspecting profiles in-game.
 
 ---
 

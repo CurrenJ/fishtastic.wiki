@@ -49,15 +49,28 @@ Finding a rhythm — tapping at regular intervals — is more effective than mas
 
 ## Targets
 
-Each target has:
+Each target has a **difficulty rating** and a **movement pattern** assigned by the server when the session starts. Both are determined by the species' [temperament](#fish-temperament) (for fish targets) or rolled randomly (for treasure targets).
 
-- A **position** on the bar (0 = bottom, 1 = top) that drifts toward random new positions every 1–6 seconds.
-- A **speed** that varies randomly each time it picks a new destination.
 - A **progress bar** starting at 50%.
+- **Catching:** when the bobber overlaps the target, progress fills. It drains when the bobber is elsewhere.
+- The fill and drain rates scale with difficulty — harder targets are faster to lose and slower to catch.
 
-**Catching:** When the bobber overlaps a target, its progress bar fills. It drains at a slower rate when the bobber is elsewhere.  
 **Success:** Progress reaches 100% → the target is caught, items are awarded.  
 **Failure:** Progress drains to 0% → the target escapes, no reward.
+
+### Movement Patterns
+
+<details>
+<summary>Spoiler: movement pattern descriptions</summary>
+
+| Pattern | Behaviour | Difficulty range |
+|---|---|---|
+| **Drift** | Slowly picks a new destination every few seconds and glides toward it. Predictable rhythm. | Low |
+| **Dart** | Pauses in place, then suddenly launches to a new position. The burst is smooth but fast. | Medium |
+| **Oscillate** | Moves in a continuous sine wave. The oscillation frequency increases as its catch progress rises — the closer you are to catching it, the harder it fights. | Medium–High |
+| **Flee** | Actively moves away from your bobber. If you leave it alone it drifts slowly, but close the gap and it races for the other end of the bar. | High |
+
+</details>
 
 ### Target Icons
 
@@ -72,10 +85,31 @@ Once you catch a target, its actual reward item is revealed before the success a
 
 ---
 
+## Fish Temperament
+
+Each Fishtastic fish species has a **temperament** that determines the difficulty range and movement patterns you can expect when that species appears as a target. Temperament is defined in a data-driven registry, so pack authors can override or add new temperaments freely.
+
+<details>
+<summary>Spoiler: temperament table</summary>
+
+| Temperament | Difficulty range | Movement patterns | Species |
+|---|---|---|---|
+| **Docile** | 0.10 – 0.30 | Drift | Bluegill, Shrimp, Starfish, Ocean Sunfish |
+| **Skittish** | 0.25 – 0.45 | Drift, Flee | Neon Tetra, Moorish Idol, Parrotfish, Garden Eel |
+| **Wily** | 0.40 – 0.65 | Oscillate, Flee | Lizardfish, Rainfordia, Royal Garden Eel, Giant Manta Ray |
+| **Aggressive** | 0.60 – 0.80 | Dart, Flee | Northern Pike, Longnose Gar |
+| **Erratic** | 0.70 – 0.95 | Dart, Oscillate | Portuguese Man O' War, Molten Moorish Idol, Frozen Giant Manta Ray |
+
+Treasure targets do not have a temperament — their difficulty and pattern are rolled randomly.
+
+</details>
+
+---
+
 ## Session Details
 
 - Sessions have **1–5 targets** (Gaussian-distributed, default mean of 2). Worms bait shifts the mean to 3.
-- Target difficulty (movement speed) is randomly chosen from presets and scaled by a difficulty modifier.
+- Target difficulty and movement pattern are driven by the species' temperament for fish targets, or rolled randomly for treasure targets.
 - The server generates all loot **before** the minigame starts. Client play cannot affect which items drop.
 - The server validates catch time — sessions completed in under 1 second are flagged in the log.
 - Sessions expire after **5 minutes** (6000 ticks) of inactivity.
