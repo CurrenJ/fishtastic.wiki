@@ -6,6 +6,18 @@ The **Fish Tank** is a decorative block that displays items inside a glass-walle
 
 ## Placing the Tank
 
+<details>
+<summary>Recipe — Fish Tank</summary>
+
+| Iron Ingot | Glass | Iron Ingot |
+|---|---|---|
+| Glass | | Glass |
+| Iron Ingot | Glass | Iron Ingot |
+
+**Yields:** 1× Fish Tank
+
+</details>
+
 Craft or obtain a **Fish Tank** block and place it like any other block. A single fish tank is one block in size and holds up to **27 items** (same as a chest).
 
 ---
@@ -74,6 +86,19 @@ Fishtastic adds two families of glass blocks designed for tank walls:
 | **Clear Stained Glass** | Tinted glass with a more transparent/clear texture |
 
 Both families exist for all **16 dye colors** plus undyed variants (**Borderless Glass** and **Clear Glass**).
+
+<details>
+<summary>Recipes — Special Glass Blocks</summary>
+
+**Borderless Stained Glass** — Shapeless, 1 ingredient:
+- 1× [Color] Stained Glass → 1× [Color] Borderless Stained Glass
+
+**Clear Stained Glass** — Shapeless, 2 ingredients:
+- 1× [Color] Stained Glass + 1× Glass → 1× [Color] Clear Stained Glass
+
+Replace `[Color]` with any of the 16 dye colors (white, orange, magenta, light blue, yellow, lime, pink, gray, light gray, cyan, purple, blue, brown, green, red, black).
+
+</details>
 
 These blocks behave like vanilla stained glass for all other purposes (light transmission, beacon beams, etc.).
 

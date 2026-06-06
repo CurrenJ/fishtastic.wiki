@@ -23,7 +23,15 @@ The rod's tooltip shows the currently loaded bait and count as a small item icon
 There are three baits, each tuned for a different style of play:
 
 ### Worms
-*Crafted from dirt/soil materials.*
+
+<details>
+<summary>Recipe — Worms</summary>
+
+Shapeless — combine **3× Dirt** (any order).
+
+**Yields:** 1× Worms
+
+</details>
 
 The volume bait. Loads up each session with more targets on average, so you'll catch more items per cast. Mod fish appear at a noticeably higher rate than bare-hook fishing (~15% of catches vs ~5% with no bait), making worms a solid stepping-stone before you unlock Gummy Worms.
 
@@ -37,7 +45,20 @@ The volume bait. Loads up each session with more targets on average, so you'll c
 | Quality bias | none |
 
 ### Gummy Worms
-*Crafted from sugar / candy materials.*
+
+<details>
+<summary>Recipe — Gummy Worms</summary>
+
+Shapeless — combine all four ingredients (any order):
+
+- 1× Worms
+- 1× Golden Carrot
+- 1× Sugar
+- 1× Diamond
+
+**Yields:** 1× Gummy Worms
+
+</details>
 
 The mod fish unlock bait. Slashes vanilla fish weights and dramatically boosts mod fish weights — mod fish will make up ~78% of your catches instead of ~5% with no bait. Also shifts the quality distribution toward higher tiers, so you'll see more Rare, Epic, and Legendary fish when using gummy worms.
 
@@ -51,7 +72,18 @@ The mod fish unlock bait. Slashes vanilla fish weights and dramatically boosts m
 | Quality bias | +1.5 (see [Fish Quality](Fish-Quality)) |
 
 ### Blazed Grub
-*Crafted from nether/fire materials.*
+
+<details>
+<summary>Recipe — Blazed Grub</summary>
+
+Shapeless — combine both ingredients (any order):
+
+- 1× Worms
+- 1× Blaze Powder
+
+**Yields:** 1× Blazed Grub
+
+</details>
 
 The high-risk, high-reward bait. Half of all targets will be treasure from the vanilla fishing treasure loot table (with a high luck bonus applied), and any fish targets are drawn exclusively from the **exotic fish pool** — the large, unusual, or dangerous species. You will almost never catch a cod or a bluegill with this bait.
 

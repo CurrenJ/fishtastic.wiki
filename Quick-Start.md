@@ -6,7 +6,19 @@ Everything you need to catch your first fish and build your first tank.
 
 ## Step 1 — Craft a Copper Fishing Rod
 
-Craft a **Copper Fishing Rod** using copper ingots in the same shape as a vanilla fishing rod (two sticks and three copper ingots). It has **250 durability**.
+Craft a **Copper Fishing Rod** using three copper ingots and two string in the same shape as a vanilla fishing rod. It has **250 durability**.
+
+<details>
+<summary>Recipe — Copper Fishing Rod</summary>
+
+| | | Copper Ingot |
+|---|---|---|
+| | Copper Ingot | String |
+| Copper Ingot | | String |
+
+**Yields:** 1× Copper Fishing Rod
+
+</details>
 
 > The Copper Fishing Rod is what activates the Fishtastic minigame. A vanilla rod still works the old way.
 
@@ -57,6 +69,18 @@ Every fish you catch has two data components visible in the tooltip:
 ---
 
 ## Step 6 — Build a Fish Tank
+
+<details>
+<summary>Recipe — Fish Tank</summary>
+
+| Iron Ingot | Glass | Iron Ingot |
+|---|---|---|
+| Glass | | Glass |
+| Iron Ingot | Glass | Iron Ingot |
+
+**Yields:** 1× Fish Tank
+
+</details>
 
 Place a **Fish Tank** block anywhere. Then:
 
