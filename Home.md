@@ -13,7 +13,7 @@ Available for **Fabric** and **NeoForge**.
 
 ## Start here
 
-- **[Getting Started](Getting-Started)** — from your first rod to your first tank
+- **[Getting Started](Getting-Started)**; from your first rod to your first tank
 
 ---
 
@@ -36,11 +36,9 @@ Available for **Fabric** and **NeoForge**.
 
 | Key | Opens |
 |---|---|
-| `Space` (or right-click) | Fishing minigame — push the bobber up |
+| `Space` (or right-click) | Fishing minigame; push the bobber up |
 | `J` | Quest Log and shop |
 | `K` | Fish Encyclopedia |
-| `/fishtastic` | Leaderboard — personal and server-wide records |
+| `/fishtastic` | Leaderboard; personal and server-wide records |
 
 You can also craft a **Quest Book** and a **Fishopedia** to open those screens from an item.
-
-If **JEI** is installed, every Fishtastic recipe — including Marine Compost ripening — shows up in it.
