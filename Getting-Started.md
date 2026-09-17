@@ -16,7 +16,7 @@ old way.
 | Stick | | String |
 
 There is also an **Obsidian Fishing Rod**, built the same way with obsidian in place of the copper.
-Save it for lava — see [Rod Gear](Rod-Gear).
+Save it for lava, see [Rod Gear](Rod-Gear).
 
 Crafting your first rod also starts a short in-game tutorial that walks you through the first cast,
 the minigame, the quest log and the shop. You can follow along or ignore it.
@@ -30,7 +30,7 @@ the single biggest upgrade available to a new angler: **the moment any bait is o
 fish drop out of the pool entirely** and you're fishing for Fishtastic species only.
 
 **Worms** are the starter bait. To get them, craft a **Marine Compost** from a fish and some dirt,
-place it down, and let it work — see [Rod Gear](Rod-Gear#worms-and-marine-compost) for the full
+place it down, and let it work, see [Rod Gear](Rod-Gear#worms-and-marine-compost) for the full
 routine. Worms also turn up cheaply in the shop. Once you have worms, everything else is built from
 them.
 
@@ -41,7 +41,7 @@ shows what's loaded and how much is left. One piece is used per successful sessi
 
 ## 3. Cast, and get ready
 
-Cast into water as normal. When something bites, the minigame opens on its own — the fish and the
+Cast into water as normal. When something bites, the minigame opens on its own. The fish and the
 conditions were already decided the moment it bit, so from here it's purely down to you.
 
 ---
@@ -54,7 +54,7 @@ A vertical bar appears with a green catch zone on it, and one or more targets dr
 - **Keep the bobber overlapping a target** to fill its bar. Let it slip and the bar drains.
 - Fill a target's bar and you land it. Empty it and the fish escapes.
 
-Different species fight differently — some drift lazily, some bolt the moment you get close. See
+Different species fight differently: some drift lazily, some bolt the moment you get close. See
 [Fishing Minigame](Fishing-Minigame).
 
 ---
@@ -66,7 +66,7 @@ bigger fish and a visible sparkle on the item. Rare catches are worth keeping fo
 your furnace.
 
 Press `K` to open the **Fish Encyclopedia**. Every species you catch is recorded there, and catching
-more of the same species peels back more of its entry — including where and when it likes to bite.
+more of the same species peels back more of its entry, including where and when it likes to bite.
 
 ---
 
@@ -81,7 +81,7 @@ which restocks daily with bait, charms, tank cosmetics and tank shapes.
 ## 7. Build a tank
 
 Craft a **Fish Tank Assembly** from a fish and a crafting table, then place and open it. Drop three
-blocks into its slots — one for the **frame**, one for the **glass**, one for the **sand** — pick a
+blocks into its slots. One for the **frame**, one for the **glass**, one for the **sand**. Pick a
 shape from the gallery, and take the finished tank out.
 
 Place the tank and right-click it holding a fish to put the fish inside. Right-click it with an
