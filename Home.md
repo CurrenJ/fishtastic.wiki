@@ -1,6 +1,6 @@
 # Fishtastic Wiki
 
-**Fishtastic** is a Minecraft mod that transforms fishing into a skill-based minigame, adds 18 new fish species with size and quality tiers, a data-driven bait and environmental system, and lets you build fully customizable fish tanks to display your catches.
+**Fishtastic** is a Minecraft mod that transforms fishing into a skill-based minigame, adds 56 new fish species with size and quality tiers, a data-driven bait and environmental system, and lets you build fully customizable fish tanks to display your catches.
 
 Available for **Fabric** and **NeoForge**.
 
