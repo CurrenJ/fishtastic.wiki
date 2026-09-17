@@ -26,15 +26,11 @@ Craft a **Copper Fishing Rod** using three copper ingots and two string in the s
 
 ## Step 2 — Load Some Bait (Optional)
 
-Open your inventory with the rod in a slot. Drag **Worms**, **Gummy Worms**, or **Blazed Grub** onto the rod to load a stack of bait into it. The rod's tooltip will show the loaded bait.
+Open your inventory with the rod in a slot. Drag **Worms** onto the rod to load a stack of bait into it. The rod's tooltip will show the loaded bait.
 
-| Bait | Best for |
-|---|---|
-| **Worms** | More targets per session; mostly vanilla fish |
-| **Gummy Worms** | Mod fish dominate the pool; quality bias toward Rare+ |
-| **Blazed Grub** | 50% treasure chance; only exotic fish when fish do appear |
+You can fish without bait — mostly vanilla fish will appear. 
 
-You can fish without bait — vanilla fish will still be available, just without any bonuses. See [Bait](Bait) for full details.
+See [Bait](Bait) for full details.
 
 ---
 
