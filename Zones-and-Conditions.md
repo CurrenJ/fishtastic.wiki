@@ -14,10 +14,10 @@ No bait, charm or luck gets around it. If you want a cave fish, you go into a ca
 |---|---|
 | **River** | Rivers, lakes and ordinary inland water. The default when nothing else applies. |
 | **Ocean** | Ocean biomes. |
-| **Deep Ocean** | Deep ocean biomes — also still counts as Ocean. |
+| **Deep Ocean** | Deep ocean biomes - also still counts as Ocean. |
 | **Cave** | More than 30 blocks below sea level, or any cave biome (lush caves, dripstone caves, deep dark) at any height. |
 | **High Altitude** | More than 30 blocks above sea level, or any snowy-peaks biome. Mountain water also counts as River. |
-| **Nether** | Any Nether biome. Lava fishing — bring the Obsidian rod. |
+| **Nether** | Any Nether biome. Lava fishing (bring the Obsidian rod ;) ). |
 
 Zones stack. A mountain stream is River *and* High Altitude at once, so it draws from both pools.
 An underground pool is River and Cave. That's why moving a hundred blocks can completely change what
