@@ -1,136 +1,80 @@
 # Fishing Minigame
 
-The Fishtastic fishing minigame replaces vanilla fishing whenever you use the **Copper Fishing Rod**. It is a skill-based reflex game where you keep a falling bobber over moving targets to reel them in.
+Cast a Fishtastic rod, wait for a bite, and instead of loot appearing in your inventory you get a
+fight. The minigame is where fishing actually happens.
 
 ---
 
-## Triggering the Minigame
+## The screen
 
-1. Cast the Copper Fishing Rod into water normally.
-2. Wait for a bite — the server generates a loot pool at the moment the fish bites.
-3. The minigame screen opens automatically. The fishing hook stays cast until the session ends.
+The minigame draws over your normal view — you keep control of your character while it runs.
 
----
-
-## Screen Layout
-
-The minigame renders as an overlay on your game screen (you keep full movement control):
-
-- A **vertical bar** in the center of the screen.
-- A **bobber** (green zone) that you control with right-click.
-- One or more **targets** (icons) that drift up and down the bar.
-- A small **progress bar** beneath each target.
+- A **vertical bar** with a green **catch zone** on it. That's your bobber.
+- One or more **targets** drifting along the bar, each with its own progress meter.
+- **Zone icons** beside the bar showing which waters you're currently fishing (ocean, river, cave
+  and so on).
 
 ---
 
 ## Controls
 
-| Action | Default |
-|---|---|
-| Push bobber up | Right-click (same key as casting) |
-| Push bobber up (alternate) | `Fishing Minigame Impulse` keybind (configurable) |
+Push the bobber upward with **`Space`** or by **right-clicking**. Gravity pulls it down constantly,
+it drifts to a stop when you stop pushing, and it bounces off the ends of the bar.
 
-Each press applies an upward impulse. Gravity pulls the bobber down continuously, so you need to tap repeatedly to keep it elevated.
-
----
-
-## Physics
-
-The bobber behaves like a small weight on a spring:
-
-- **Gravity** pulls it downward each tick.
-- **Friction** gradually damps velocity.
-- **Bounce** — if the bobber hits the top or bottom wall it bounces with 60% velocity retained.
-- Each right-click impulse adds a fixed upward velocity increment.
-
-Finding a rhythm — tapping at regular intervals — is more effective than mashing.
+Holding the input applies steady lift; tapping gives you finer control. Finding a rhythm beats
+mashing.
 
 ---
 
-## Targets
+## Catching
 
-Each target has a **difficulty rating** and a **movement pattern** assigned by the server when the session starts. Both are determined by the species' [temperament](#fish-temperament) (for fish targets) or rolled randomly (for treasure targets).
+Keep the bobber overlapping a target and its progress fills. Move off it and progress drains.
 
-- A **progress bar** starting at 50%.
-- **Catching:** when the bobber overlaps the target, progress fills. It drains when the bobber is elsewhere.
-- The fill and drain rates scale with difficulty — harder targets are faster to lose and slower to catch.
+- **Fill the meter** → the fish is landed.
+- **Drain it to empty** → the fish escapes, and you get nothing for it.
 
-**Success:** Progress reaches 100% → the target is caught, items are awarded.  
-**Failure:** Progress drains to 0% → the target escapes, no reward.
+Every target in a session is independent. You can land some and lose others in the same cast.
 
-### Movement Patterns
-
-<details>
-<summary>Spoiler: movement pattern descriptions</summary>
-
-| Pattern | Behaviour | Difficulty range |
-|---|---|---|
-| **Drift** | Slowly picks a new destination every few seconds and glides toward it. Predictable rhythm. | Low |
-| **Dart** | Pauses in place, then suddenly launches to a new position. The burst is smooth but fast. | Medium |
-| **Oscillate** | Moves in a continuous sine wave. The oscillation frequency increases as its catch progress rises — the closer you are to catching it, the harder it fights. | Medium–High |
-| **Flee** | Actively moves away from your bobber. If you leave it alone it drifts slowly, but close the gap and it races for the other end of the bar. | High |
-
-</details>
-
-### Target Icons
-
-Targets are hidden during play to preserve suspense:
-
-| Icon | Reward type |
-|---|---|
-| Generic fish | A fish from the fish loot pool |
-| Chest | Treasure (vanilla fishing treasure loot) |
-
-Once you catch a target, its actual reward item is revealed before the success animation plays.
+Targets stay hidden while you fight them — a fish silhouette means a fish, a chest means treasure —
+and the actual item is only revealed when you land it. (One charm can reveal a target's rarity
+early; see [Rod Gear](Rod-Gear).)
 
 ---
 
-## Fish Temperament
+## How fish fight
 
-Each Fishtastic fish species has a **temperament** that determines the difficulty range and movement patterns you can expect when that species appears as a target. Temperament is defined in a data-driven registry, so pack authors can override or add new temperaments freely.
+Species don't all behave the same on the line. Some drift lazily and practically land themselves.
+Some bolt the moment your bobber gets near. Some hold a rhythm you can learn, and some fight harder
+the closer you get to landing them — the last stretch of a difficult fish is the worst part of it.
 
-<details>
-<summary>Spoiler: temperament table</summary>
-
-| Temperament | Difficulty range | Movement patterns | Species |
-|---|---|---|---|
-| **Docile** | 0.10 – 0.30 | Drift | Bluegill, Shrimp, Starfish, Ocean Sunfish |
-| **Skittish** | 0.25 – 0.45 | Drift, Flee | Neon Tetra, Moorish Idol, Parrotfish, Garden Eel |
-| **Wily** | 0.40 – 0.65 | Oscillate, Flee | Lizardfish, Rainfordia, Royal Garden Eel, Giant Manta Ray |
-| **Aggressive** | 0.60 – 0.80 | Dart, Flee | Northern Pike, Longnose Gar |
-| **Erratic** | 0.70 – 0.95 | Dart, Oscillate | Portuguese Man O' War, Molten Moorish Idol, Frozen Giant Manta Ray |
-
-Treasure targets do not have a temperament — their difficulty and pattern are rolled randomly.
-
-</details>
+You'll learn the ones that give you trouble by catching them, not by reading a table. Two things are
+worth knowing up front: **higher-quality fish fight harder** than common ones of the same species,
+and treasure behaves independently of whatever fish are in the water with it.
 
 ---
 
-## Session Details
+## Targets per cast
 
-- Sessions have **1–5 targets** (Gaussian-distributed, default mean of 2). Worms bait shifts the mean to 3.
-- Target difficulty and movement pattern are driven by the species' temperament for fish targets, or rolled randomly for treasure targets.
-- The server generates all loot **before** the minigame starts. Client play cannot affect which items drop.
-- The server validates catch time — sessions completed in under 1 second are flagged in the log.
-- Sessions expire after **5 minutes** (6000 ticks) of inactivity.
-- Only one active session per player at a time.
+Most casts produce a small handful of targets. Some bait puts more on the line at once, some fewer
+but better. The specialist baits also change how the fight feels — a narrower catch window, faster
+fish, or a slower-filling bar — see [Rod Gear](Rod-Gear#specialist-bait). Whatever the session
+generated is fixed before you start playing.
 
 ---
 
-## Rewards
+## Ending a session
 
-At session end, the server awards caught items directly to your inventory (or drops them at your feet if full). Each fish catch is also recorded to the persistent leaderboard database. One piece of bait is consumed if at least one item was rewarded.
+The session ends once every target is either landed or lost. Your catches go straight into your
+inventory (or drop at your feet if it's full), you get a little XP, quest progress ticks over, and
+one piece of bait is consumed. Equipped hooks and charms take a little wear each time.
 
-### What Influences the Loot Pool
+You can only have one session running at a time, and a session left open indefinitely eventually
+times out.
 
-The server samples the loot pool at bite time using the following inputs:
+---
 
-| Factor | Effect |
-|---|---|
-| **Bait type** | Shifts vanilla vs. mod fish weights, treasure chance, target count, quality bias |
-| **Biome** (hook position) | Per-species weight multipliers based on habitat |
-| **Time of day** | Per-species weight multipliers (dawn, day, dusk, night) |
-| **Weather** | Per-species weight multipliers (clear, rain, thunder) |
-| **Luck enchantment** | Added to the treasure loot table luck parameter |
+## Fishing in lava
 
-See [Bait](Bait) for full details on each factor and the formula used.
+Fishtastic rods can fish in lava, but heat chews through them. The Copper rod does it badly and
+suffers for it; the **Obsidian Fishing Rod** is fully immune and is the tool meant for the job. It's the only way to
+reach the Nether's fish — see [Zones and Conditions](Zones-and-Conditions).

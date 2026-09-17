@@ -1,5 +1,10 @@
 # Minigame Sprite Sizing — Developer Reference
 
+> **Out of date (2026-09).** The five constants below have since been folded into the
+> `FishingBarLayout` record in `FishingMinigameAnimation.java` (`LAYOUT` and `LAYOUT_SMALL` — the
+> latter is the narrower bar Small Fish Bait uses). The coordinate-space explanation still applies;
+> the line numbers and constant names do not.
+
 This document explains how the fishing minigame bar and bobber sprites are positioned and rendered, and exactly which values to change when you resize or reshape those textures.
 
 ---
