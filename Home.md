@@ -1,6 +1,6 @@
 # Fishtastic Wiki
 
-**Fishtastic** adds a fishing minigame and a catalog collection system to the game.
+**Fishtastic** adds a fishing minigame, 50+ new species of fish to collect, and tanks to show them in.
 
 Every cast opens a quick time minigame where you fight to catch the fish before it gets away. What bites depends on where
 you are, when you're fishing, and what you've rigged onto your rod. What you catch feeds a
