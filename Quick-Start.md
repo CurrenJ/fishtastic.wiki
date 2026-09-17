@@ -26,7 +26,7 @@ Craft a **Copper Fishing Rod** using three copper ingots and two string in the s
 
 ## Step 2: Load Some Bait (Optional)
 
-Open your inventory with the rod in a slot. Drag **Worms** onto the rod to load a stack of bait into it. The rod's tooltip will show the loaded bait.
+Open your inventory with the rod in a slot. Drag **Worms** onto the rod and right click to load a stack of bait into it. The rod's tooltip will show the loaded bait.
 
 You can fish without bait, however mostly vanilla fish will appear. 
 
