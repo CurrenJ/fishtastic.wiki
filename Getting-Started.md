@@ -6,7 +6,7 @@ Everything you need for your first catch, your first quest reward, and your firs
 
 ## 1. Craft a rod
 
-Craft a **Copper Fishing Rod** — the same shape as a vanilla rod, with copper ingots in place of the
+Craft a **Copper Fishing Rod** in the same shape as a vanilla rod, with copper ingots in place of the
 two upper sticks. This is the rod that opens the Fishtastic minigame; a vanilla rod still fishes the
 old way.
 
