@@ -1,8 +1,8 @@
 # Fishtastic Wiki
 
-**Fishtastic** turns fishing from a waiting game into the main event.
+**Fishtastic** adds a fishing minigame and a catalog collection system to the game.
 
-Every cast opens a hands-on minigame where you fight the fish yourself. What bites depends on where
+Every cast opens a quick time minigame where you fight to catch the fish before it gets away. What bites depends on where
 you are, when you're fishing, and what you've rigged onto your rod. What you catch feeds a
 collection you fill out, quests you complete, a shop you spend at, and aquariums you build to show
 it all off.
