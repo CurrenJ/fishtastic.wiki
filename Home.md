@@ -17,21 +17,6 @@ Available for **Fabric** and **NeoForge**.
 
 ---
 
-## The loop
-
-```
-Rig your rod  →  pick your spot  →  win the minigame  →  catch fish
-      ↑                                                       ↓
-  buy gear  ←  spend tokens  ←  complete quests  ←  record the catch
-      ↓
- unlock tank shapes and cosmetics  →  build the aquarium
-```
-
-Nothing in that loop routes you away from fishing. Rewards either change how the minigame feels or
-make your display better.
-
----
-
 ## Pages
 
 | Page | What it covers |
