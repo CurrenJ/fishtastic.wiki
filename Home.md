@@ -33,7 +33,7 @@ New to Fishtastic? Start here:
 |---|---|
 | Copper Fishing Rod | Triggers the fishing minigame instead of vanilla loot; holds bait |
 | Worms | Bait — volume fishing, mostly vanilla fish |
-| Gummy Worms | Bait — unlocks mod fish pool, boosts quality |
+| Gummy Worms | Bait — high quality, rare fish |
 | Blazed Grub | Bait — 50% treasure, exotic fish only |
 | Pile of Fish | A bundle item that holds multiple fish |
 | Fish Tank | Decorative block to display items; fully customizable |
