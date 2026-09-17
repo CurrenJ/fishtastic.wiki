@@ -92,6 +92,6 @@ each other and they merge into one big aquarium. See [Fish Tanks](Fish-Tanks).
 
 ## Where to go next
 
-- Rig your rod properly — [Rod Gear](Rod-Gear)
-- Hunt a specific species — [Zones and Conditions](Zones-and-Conditions)
-- Chase bigger fish — [Your Catches](Your-Catches)
+- Rig your rod properly: [Rod Gear](Rod-Gear)
+- Hunt a specific species: [Zones and Conditions](Zones-and-Conditions)
+- Chase bigger fish: [Your Catches](Your-Catches)
