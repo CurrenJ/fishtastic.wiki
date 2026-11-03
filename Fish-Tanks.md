@@ -81,9 +81,16 @@ again. Existing connections aren't affected either way.
 The tank floor is a fine grid of cells, and each cell can hold one decoration. Just hold a cosmetic
 and right-click the tank — the cell you're aiming at is the one that gets it.
 
-**Vanilla decorations** work straight out of the world: coral fans of every type, seagrass, kelp,
-sea pickles, dead bush. Sea pickles and kelp grow — right-click an existing one with another of the
-same to add a pickle to the cluster or another segment of kelp.
+**Vanilla decorations** work straight out of the world: coral and coral fans of every type
+(living or dead), seagrass, kelp, sea pickles, and just about every land plant — every flower
+(tall ones included), saplings and azaleas, grass, ferns, bushes, sweet berry bushes, dripleaf,
+cactus, sugar cane, bamboo, mushrooms and nether fungi and roots. Flowers from other mods work too,
+as long as the mod lists them as flowers for the loader. Sea pickles, pink petals,
+wildflowers, leaf litter and kelp grow — right-click an existing one with another of the same to
+add to the cluster or another segment of kelp.
+
+Some items hang from the tank's lid instead: chains, lanterns, pointed dripstone, hanging roots,
+spore blossoms, weeping vines, glow berries and pale hanging moss.
 
 **Custom cosmetics** come from the shop and from quests, and they're the real showpieces: treasure
 chests, castle ruins, coral reefs, trees, gazebos, lamps in a range of materials, fence arches in
