@@ -1,114 +1,69 @@
 # Your Catches
 
-What comes out of the water, and what it's good for.
-
----
-
 ## Quality
 
-Every fish you land is graded: **Common**, **Uncommon**, **Rare**, **Epic**, **Legendary**. The
-tooltip shows it in colour, and anything above Common carries a visible sparkle that gets stronger
-with the tier.
+Fish are graded **Common**, **Uncommon**, **Rare**, **Epic** or **Legendary**. Anything above Common sparkles, more so at higher tiers. Higher quality means a bigger fish and a harder fight, and it matters for quests, records and Marine Compost.
 
-Quality does three things:
-
-- **Size.** Higher tiers run substantially bigger, so trophies and quality go hand in hand.
-- **Difficulty.** A high-quality fish fights harder in the minigame than a common one of the same
-  species. Landing a Legendary is meant to feel earned.
-- **Value.** Quests, records and Marine Compost all care about quality.
-
-Bait is the main lever on quality — **Gummy Worms** most of all — with the **Iron Hook** adding a further
-nudge. See [Rod Gear](Rod-Gear).
-
----
+Bait affects quality most, especially **Gummy Worms**. The **Iron Hook** helps a little. See [Rod Gear](Rod-Gear).
 
 ## Size
 
-Fish are measured in centimetres, shown on the tooltip. Size is rolled per catch around the
-species' natural range and pushed upward by quality, in proportion to that species' own size. A
-Legendary averages about 1.6× the size of a Common of the same species, so a Legendary tetra is a very
-big tetra, not a pike.
-
-Size matters for three reasons: some quests demand a minimum, your personal and server bests are
-tracked per species, and a fish is displayed **at true scale** in a tank — a genuine monster looks
-like one.
-
----
+Size is shown in centimetres on the tooltip and rolled per catch. Quality scales it in proportion to the species: a Legendary averages about 1.6× a Common of the same species. Some quests require a minimum size, and bests are tracked per species.
 
 ## Treasure
 
-Some targets in a session are treasure chests rather than fish. Treasure rolls a quality just like a
-fish does, and the quality decides what's inside:
+Some targets are treasure chests. Treasure rolls a quality like a fish does, which decides the loot:
 
-| Quality | What you can find |
+| Quality | Loot |
 |---|---|
-| **Common** | Worms, or sometimes trash |
+| **Common** | Worms, sometimes trash |
 | **Uncommon** | Copper Fishing Rod, Rusted Hook, Little Fish Box, Angler's Almanac, specialist bait |
 | **Rare** | Enchanted book, Iron Hook, Golden Hook, Gummy Worms, Blazed Grub |
 | **Epic** | Amethyst, Crystal Ball, Four-Leaf, Luna or Banana Charm |
-| **Legendary** | A stack of fish tanks with randomly rolled materials and shape |
+| **Legendary** | A stack of fish tanks with random materials and shape |
 
-**Blazed Grub** turns half of every session into treasure hunting; the **Golden Hook** adds to your
-treasure chance, and the **Four-Leaf Charm** multiplies the total by 1.5. The **Rusted Hook** rules
-treasure out entirely.
-
----
+**More treasure:** Blazed Grub makes half your targets treasure, the Golden Hook adds to your chance, and the Four-Leaf Charm multiplies the total by 1.5. The Rusted Hook removes treasure entirely.
 
 ## Trash
 
-Some casts pull up **Sea Glass**, an **Old Tire**, or **Plastic Litter**. It isn't a dead loss:
+**Sea Glass**, **Old Tires** and **Plastic Litter** count toward the [Cleanup goal](Quests-and-Shop#cleanup) and can be processed:
 
-- Every trash catch feeds the server-wide **Clean Up the Waters** goal, which pays out tokens to
-  everyone who contributed each time it hits a milestone — see [Quests and the Shop](Quests-and-Shop).
-- Trash processes into useful materials: sea glass smelts into glass, an old tire smelts into coal,
-  and plastic litter cuts into string.
+| Trash | Becomes | How |
+|---|---|---|
+| Sea Glass | Glass | Smelt |
+| Old Tire | Coal | Smelt |
+| Plastic Litter | String | Stonecutter |
 
-Fishing with **no bait** produces a great deal of trash — that's the nudge to load bait. The **Iron
-Hook** reduces trash, the **Rusted Hook** deliberately increases it if you're farming the cleanup goal.
+Fishing with no bait gives a lot of trash. The Iron Hook reduces it, and the Rusted Hook increases it.
 
----
-
-## What to do with fish
+## Uses for fish
 
 | Use | How |
 |---|---|
-| **Display it** | Right-click a fish into a fish tank. This is the point of the mod — see [Fish Tanks](Fish-Tanks). |
-| **Eat it** | Any Fishtastic fish cooks into cooked cod in a furnace, smoker or campfire. |
-| **Compost it** | Craft it with dirt into a **Marine Compost** to farm worms. Quality massively increases the yield, so compost your junk and keep your trophies. |
-| **Craft with it** | A fish plus a book makes a **Quest Book**; a fish plus a crafting table makes a **Fish Tank Assembly**; an Electric Eel ringed with planks and copper makes an **Electric Fish Organizer**. |
-| **Record it** | Every catch is logged automatically to your encyclopedia and to the server records. |
-
-Every landed fish also drops a little XP.
-
----
+| **Display** | Right-click a fish tank with the fish. See [Fish Tanks](Fish-Tanks). |
+| **Eat** | Cooks into cooked cod in a furnace, smoker or campfire. |
+| **Compost** | Craft with dirt into **Marine Compost** to farm worms. Better fish give more worms. |
+| **Craft** | Fish + book = **Quest Book**. Fish + crafting table = **Fish Tank Assembly**. Electric Eel ringed with planks and copper = **Electric Fish Organizer**. |
 
 ## Pile of Fish
 
-A **Pile of Fish** bundles many fish into one slot — the sane way to carry a haul home. Pick up a fish
-and click it onto another to start one. It behaves like a bundle in your inventory: drop fish onto it
-to stuff them in, and double-click a fish to sweep every matching fish in the screen into one pile.
+Holds many fish in one slot. Each fish has its own size and quality, so fish don't stack normally.
 
-- Right-click a tank while holding a pile to drop its top fish in; shift-right-click the tank to
-  pull the top fish back out into the pile.
-- Right-click the top of a solid block while holding a pile (or a single fish) to start a **Fish Pile** on the
-  ground — a stack of fish you can keep adding to one at a time. Shift-right-click it to take one
-  back.
-- The **Little Fish Box** charm does the bundling for you as you catch, from anywhere in your
-  inventory.
+- **Start one:** pick up a fish and click it onto another.
+- **Gather:** double-click a fish to pull every matching fish on screen into a pile.
+- **Tanks:** right-click a tank to add the pile's top fish. Shift-right-click to pull the top fish back out.
+- **Automatic:** the Little Fish Box charm piles catches for you from anywhere in your inventory.
+
+### Fish Pile (on the ground)
+
+Right-click the top of a solid block with a pile or a fish to start a stack on the ground. Shift-right-click it to take one back.
 
 ### Electric Fish Organizer
 
-A double-chest-sized container that only accepts fish and Piles of Fish. Whatever you drop in — loose
-or already piled — it folds into one pile per species, sorted alphabetically, with each pile ordered
-by quality and then size. Click the sort button to order by species, quality, size or zone instead.
-It's the sane way to store a big collection, and hoppers feed it.
-
----
+A double-chest-sized container for fish and piles only. It folds everything into one pile per species, and hoppers can feed it. Click the sort button to sort by species, quality, size or zone.
 
 ## Records
 
-Your catches are tracked permanently by the server. Once its size section is open, each species'
-encyclopedia entry shows **your best** and the **server best**, alongside how many you've caught.
+Once a species' size section is open, its encyclopedia entry shows your best and the server best.
 
-Press `L`, use a **Leaderboards Book** or run `/fishtastic` to open the **Leaderboards** — your catch counts and biggest catches per species,
-and the top anglers and biggest fish across the whole server.
+Press `L`, use a **Leaderboards Book** or run `/fishtastic` to see your catch counts, your biggest catches, the top anglers and the server's biggest fish.

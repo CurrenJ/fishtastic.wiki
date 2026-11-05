@@ -1,58 +1,31 @@
 # Fish Encyclopedia
 
-The encyclopedia is your collection log and your field guide in one. Press **`K`**, or use a
-**Fishopedia**. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (a book
-and a fish), then craft that on its own. Crafting a book on its own turns it into the next of the
-three: Quest Book, Fishopedia, Leaderboards Book.
+Press `K` or use a **Fishopedia**. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (book + fish), then craft that on its own. Crafting a book on its own turns it into the next one: Quest Book, Fishopedia, Leaderboards Book.
 
-It lists every species in the mod. Ones you've never caught show as `???` — the roster tells you how
-much is left to find without telling you what it is. (A few unlisted oddities don't appear at all
-until you've caught one.)
+Species you haven't caught show as `???`. A few unlisted species don't appear until you catch one.
 
----
+## Unlocking entries
 
-## Entries unlock as you fish
+Catching a species repeatedly opens its entry section by section:
 
-Catching a species once puts it in the book. Catching it *repeatedly* peels the entry open a section
-at a time:
-
-| Section | What it tells you |
+| Section | What it shows |
 |---|---|
-| **Name** | What the thing you keep catching actually is |
-| **Size** | How big it runs and how it fights, plus your best and the current server best |
+| **Name** | The species' name |
+| **Size** | Size range, how it fights, your best and the server best |
 | **Bait** | Which baits favour it |
-| **Habits** | Its times, weather, moon and biome preferences, with a verdict on how good your current spot is |
-| **Notes** | A written entry about the species |
+| **Habits** | Preferred times, weather, moon and biomes, plus a rating of your current spot |
+| **Notes** | A written entry on the species |
 
-Its **zones** are visible from the start, so you're never hunting blind. Complete an unlisted species'
-hidden quest, or every section of any other species, and you can **bond** with it as a companion: see
-the [FAQ](FAQ).
+Zones are visible from the start. The rarer the species, the fewer catches each section takes: a few for very rare fish, up to 50 for abundant ones.
 
-Clicking a fish in a quest's reward or objective display jumps straight to its entry.
+Each section also has a token reward (8 tokens per species). Press **Claim** to collect. The Fishopedia item flags itself when a reward is waiting, and its tooltip shows how many species you've discovered.
 
-Each section unlocks at its own catch count, set by how rare the species is. A very rare fish opens
-up within a few catches, while an abundant one can take up to 50. Each section also has a small
-**token** reward waiting (8 tokens per species). Press **Claim** to collect it, so filling out the book
-funds your shopping.
+Clicking a fish in a quest jumps to its entry.
 
----
+## Finding a fish
 
-## How to use it
+Open the entry's **How to catch** tab to see where it bites and, once you've unlocked its habits, when. Conditions you're meeting right now are marked, including the effect of an equipped charm.
 
-The encyclopedia is the answer to "where do I find X?" Open the entry, and its **How to catch** tab
-shows where to go and, once you've learned its habits, when. Conditions are marked when your current
-situation matches, so you can stand at the water and check whether you're actually set up
-right — including the effects of any charm you're wearing.
+## Companions
 
-Working the other way round is just as useful: if you keep catching something you don't want, check
-its entry to learn what conditions you're accidentally satisfying.
-
----
-
-## Progress
-
-The Fishopedia item's tooltip tracks how many species you've discovered out of the total, and the
-book flags itself when you have a reward waiting to be claimed.
-
-Collecting species is also its own quest track — see [Quests and the Shop](Quests-and-Shop) for the
-Collect quests, which ask for every species in a zone.
+Complete an entry to **bond** with that species as a companion. Unlisted species bond through a hidden quest instead. See the [FAQ](FAQ).
