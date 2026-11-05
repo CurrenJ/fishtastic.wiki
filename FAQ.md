@@ -39,11 +39,11 @@ You don't need the books: press [J] for quests, [K] for the Fishopedia and [L] f
 
 ## How do I earn Fishing Tokens?
 
-Catches count towards quests automatically. Open your quests [J] and click Claim on any finished quest. Fishopedia rewards also pay tokens. Spend them in the Shop, the emerald tab in your quests, which restocks each Minecraft day.
+Catches count towards quests automatically. Open your quests [J] and click Claim on any finished quest. Fishopedia rewards also pay tokens. Spend them in the Shop, on the Market tab in your quests, which restocks each Minecraft day.
 
 ## How do I get hooks and charms?
 
-Craft an Iron Hook from an iron ingot and string, or a Rusted Hook from a copper ingot and string. Charms can't be crafted. They come from quests and the Shop.
+Craft an Iron Hook from an iron ingot and string, or a Rusted Hook from a copper ingot and string. Charms can't be crafted. They come from quests, the Shop and treasure.
 
 ## How do I make a fish tank?
 
