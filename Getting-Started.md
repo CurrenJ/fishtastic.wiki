@@ -24,7 +24,7 @@ Cast into water. When the bobber dips, use the rod again (or press `Space`) to s
 
 ## 4. Win the minigame
 
-- Hold `Space` or right-click to raise the green bar. Let go and it falls.
+- Hold right-click to raise the green bar. Let go and it falls.
 - Keep the bar over a target and it grows as you reel it in. Centre it to reel faster.
 - Off the bar, a target shrinks and turns red. If it shrinks too far, it gets away.
 
@@ -36,7 +36,7 @@ Every fish has a **quality** (Common to Legendary) and a **size**. Press `K` to 
 
 ## 6. Claim your first quest
 
-Press `J` for the **Quest Log**. Catches count automatically, so click **Claim** on anything finished to earn **tokens**. Spend them in the **Shop** on the Market tab.
+Use the Quest Book item to open the **Quest Log**. Catches count automatically, so click **Claim** on anything finished to earn **tokens**. Spend them in the **Shop** on the Market tab.
 
 ## 7. Build a tank
 
