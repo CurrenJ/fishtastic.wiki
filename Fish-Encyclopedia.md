@@ -2,7 +2,7 @@
 
 Use a **Fishopedia** item to open a fish field guide. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (book + fish), then craft that on its own. Crafting a book on its own turns it into the next one: Quest Book, Fishopedia, Leaderboards Book.
 
-Species you haven't caught show as `???`. A few unlisted species don't appear until you catch one.
+Species you haven't caught show as `???`. A few unlisted species don't appear until you catch one. You can also reveal a species' name with a [spyglass](Wild-Fish#spyglass).
 
 ## Unlocking entries
 
@@ -28,4 +28,4 @@ Open the entry's **How to catch** tab to see where it bites and, once you've unl
 
 ## Companions
 
-Complete an entry to **bond** with that species as a companion. Unlisted species bond through a hidden quest instead. See the [FAQ](FAQ).
+Complete an entry to **bond** with that species as a companion. Unlisted species bond through a hidden quest instead. See [Fish Companions](Fish-Companions).

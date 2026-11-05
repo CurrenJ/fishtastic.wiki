@@ -32,7 +32,7 @@ If you landed anything, one bait is used up and your hooks and charms wear a lit
 
 ## Fish you can see
 
-Most fish swimming in the world are scenery, but fish marked with sparkles can be caught. Cast nearby and one may swim to your bobber and take one of that cast's target slots.
+Most fish swimming in the world are scenery, but fish marked with sparkles can be caught. Cast nearby and one may swim to your bobber and take one of that cast's target slots. See [Wild Fish](Wild-Fish).
 
 ## Fishing in lava
 

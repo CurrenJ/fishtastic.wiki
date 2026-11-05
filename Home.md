@@ -19,6 +19,9 @@ New here? Start with [Getting Started](Getting-Started). Got a question? Try the
 | [Fish Encyclopedia](Fish-Encyclopedia) | Unlocking entries and rewards |
 | [Quests and the Shop](Quests-and-Shop) | Quests, tokens, the shop |
 | [Fish Tanks](Fish-Tanks) | Building, filling and decorating tanks |
+| [Fish Shelters](Fish-Shelters) | Cosmetics that fish swim into |
+| [Fish Companions](Fish-Companions) | Bonding and managing your party |
+| [Wild Fish](Wild-Fish) | Scenery fish, sparkling schools, spyglass |
 
 ## Controls
 

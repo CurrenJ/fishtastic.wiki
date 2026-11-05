@@ -59,7 +59,7 @@ Sea pickles, pink petals, wildflowers, leaf litter and kelp grow: right-click on
 
 **Hanging from the lid:** chains, lanterns, pointed dripstone, hanging roots, spore blossoms, weeping vines, glow berries, pale hanging moss.
 
-**Shop cosmetics:** treasure chests, castle ruins, coral reefs, trees, gazebos, lamps, fence arches, campfires, mossy boulders, leaf litter and more. Some span several cells and face the way you're facing.
+**Shop cosmetics:** treasure chests, castle ruins, coral reefs, trees, gazebos, lamps, fence arches, campfires, mossy boulders, leaf litter and more. Some span several cells and face the way you're facing, and some are [shelters](Fish-Shelters) that fish swim into.
 
 ## Moving a tank
 
