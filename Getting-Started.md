@@ -18,8 +18,10 @@ old way.
 There is also an **Obsidian Fishing Rod**, built the same way with obsidian in place of the copper.
 Save it for lava, see [Rod Gear](Rod-Gear).
 
-Crafting your first rod also starts a short in-game tutorial that walks you through the first cast,
-the minigame, the quest log and the shop. You can follow along or ignore it.
+Crafting your first rod also gives you a **Quest Book**, a **Fishopedia** and a **Leaderboards Book**,
+and offers a short, optional lesson on loading bait, casting and the minigame. Accept it and you also
+get 8 worms. If you need help later, open the pause menu and choose **Fishtastic help** to practise or
+read the [FAQ](FAQ).
 
 ---
 
@@ -31,8 +33,8 @@ fish drop out of the pool entirely** and you're fishing for Fishtastic species o
 
 **Worms** are the starter bait. To get them, craft a **Marine Compost** from a fish and some dirt,
 place it down, and let it work, see [Rod Gear](Rod-Gear#worms-and-marine-compost) for the full
-routine. Worms also turn up cheaply in the shop. Once you have worms, everything else is built from
-them.
+routine. Worms also turn up cheaply in the shop, and the First Catch quest gives you some. Once you
+have worms, everything else is built from them.
 
 To load bait, put the rod in an inventory slot and drop the bait stack onto it. The rod's tooltip
 shows what's loaded and how much is left. One piece is used per successful session.
@@ -41,18 +43,18 @@ shows what's loaded and how much is left. One piece is used per successful sessi
 
 ## 3. Cast, and get ready
 
-Cast into water as normal. When something bites, the minigame opens on its own. The fish and the
-conditions were already decided the moment it bit, so from here it's purely down to you.
+Cast into water as normal. When the bobber dips, use the rod again (or press `Space`) to start the
+minigame. What's on the line is decided as it opens, so from here it's purely down to you.
 
 ---
 
 ## 4. Win the minigame
 
-A vertical bar appears with a green catch zone on it, and one or more targets drifting up and down.
+A vertical track appears with a green bar on it, and one or more targets drifting up and down.
 
-- **Push the bobber up** with `Space` or right-click. Gravity pulls it back down.
-- **Keep the bobber overlapping a target** to fill its bar. Let it slip and the bar drains.
-- Fill a target's bar and you land it. Empty it and the fish escapes.
+- **Raise the green bar** by holding `Space` or right-click. Let go and it falls.
+- **Keep the bar over a target** and the target grows as you reel it in. Centre it to reel faster.
+- Off the bar, a target shrinks and turns red. If it shrinks too far, it gets away.
 
 Different species fight differently: some drift lazily, some bolt the moment you get close. See
 [Fishing Minigame](Fishing-Minigame).
@@ -73,7 +75,7 @@ more of the same species peels back more of its entry, including where and when 
 ## 6. Claim your first quest
 
 Press `J` for the **Quest Log**. You'll already have made progress: catching fish completes quests
-automatically. Claim anything that's done to earn **tokens**, then spend them in the **Shop** tab,
+automatically. Claim anything that's done to earn **tokens**, then spend them in the **Shop** on the Market tab,
 which restocks daily with bait, charms, tank cosmetics and tank shapes.
 
 ---

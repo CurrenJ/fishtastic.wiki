@@ -11,95 +11,99 @@ done, hit **Claim** to collect.
 ## The currency
 
 Quests pay out **tokens** (the coin icon in the log's corner). Tokens are the mod's currency and
-there's exactly one place to spend them: the **Shop** tab.
+there's exactly one place to spend them: the **Shop**, on the Market tab.
 
-Tokens also come from unlocking encyclopedia sections and from the shared cleanup goal, so a player
+Tokens also come from claiming encyclopedia unlocks and from the shared cleanup goal, so a player
 who fishes broadly always has something coming in.
 
 ---
 
 ## The tabs
 
-### Daily
+### Today
 
-A handful of quests, refreshed every in-game day, in three difficulty grades — **Bronze**,
+Four daily quests, refreshed every in-game day, in three difficulty grades — **Bronze**,
 **Silver** and **Gold**. Each is a self-contained ask: catch some fish at night, land something big,
 haul in some trash, fish in a storm, clear out a specific zone.
 
 Dailies are the reliable income. If you're not sure what to do with a session, open the log and go
 do whichever daily fits where you already are. Quests whose conditions can't currently be met
-(wrong weather, wrong time) show a status pip so you can tell at a glance what's actually available
-right now.
+(wrong weather, wrong time) are marked so you can tell at a glance what's actually available right
+now.
 
-The tab also shows a countdown to the next reset.
+The tab also shows a countdown to the next reset. Your very first quest, **First Catch**, sits here
+too: catch any fish to earn tokens, worms and your first tanks.
 
-### Mastery
+### Goals
 
 Long, tiered chains. "Catch 50 fish", then 100, then 250, then 500 — and per-species versions for
 Bluegill, Neon Tetra and Longnose Gar. Each tier unlocks the next, and progress is counted from your
 **lifetime** totals, so a tier you unlock late already reflects everything you've caught before.
 
-Mastery is the backbone track: keep fishing and it advances by itself.
+Goals are the backbone track: keep fishing and it advances by itself.
 
-### Explorer
+### Explore
 
 Themed one-offs. Catch ten fish at dusk, five while it's snowing, three Blazed Grub in the Nether;
 catch two different species in a single cast; catch every cephalopod, every salmonid, every living
 fossil. Several are about the aquarium instead — display your first fish, keep five Bluegill in one
 tank, put a hundred fish into tanks over your lifetime.
 
-A few Explorer quests are hidden until you stumble into them — quiet rewards for the oddities that
+A few Explore quests are hidden until you stumble into them — quiet rewards for the oddities that
 don't appear in the ordinary collection quests.
 
-### Collector
+### Collect
 
 Collection goals. Catch every species in a zone (one quest per zone), every species in the game, or
 a fish on every kind of bait. These are the reason to go somewhere uncomfortable — the Nether pool,
 the deep ocean, the caves — and they pair naturally with the [Fish Encyclopedia](Fish-Encyclopedia).
 
-### Challenge
+### Trials
 
 Specific, demanding feats. Land an Epic in a thunderstorm. Take five frenzied fish at dawn, all Rare
 or better. Catch five Legendaries. Clear every daily in a single day. These carry the best rewards,
 including the showiest tank shapes and several of the charms.
 
-### Shop
+### Market (the Shop)
 
 Four items in stock, restocked daily. What's on offer is drawn fresh each rotation, so the shop is a
 reason to check in rather than a static price list.
 
 - **Bait** — worms and the four specialist baits, if you'd rather buy than craft. Gummy Worms and
   Blazed Grub are craft-only.
-- **Charms** — a reserved slot means a charm shows up regularly rather than getting crowded out.
-  Most charms only enter the pool once you've claimed the quest that first awards them; the
-  Angler's Almanac and Little Fish Box are always eligible. The Storm Charm is here too.
+- **Charms** — charms get their own draw, which swaps a charm into the stock a little over half the
+  time, so they don't get crowded out. Most charms only enter that pool once you've claimed the quest
+  that first awards them; the Angler's Almanac and Little Fish Box are always eligible. The Storm
+  Charm is sold with the regular stock.
 - **Tank cosmetics** — decorations for your aquarium
 - **Tank shapes** — the alternate tank bodies, once you've unlocked them
 
-Most entries have a per-day purchase limit. You can pay to **Refresh** the stock without waiting for
-tomorrow, but the price doubles each time you do it in the same rotation — 25, then 50, 100 and 200
-tokens, where it stays. One reroll is a decision, four is a fortune.
+Most entries have a per-day purchase limit. You get one free **reroll** of the stock each in-game day.
+After that you can pay to reroll without waiting for tomorrow, but the price doubles each time — 25,
+then 50, 100 and 200 tokens, where it stays. One reroll is a decision, four is a fortune.
 
-### Clean Up the Waters
+### Cleanup
 
-A shared, server-wide goal. Every scrap of trash caught by *anyone* counts toward the same total,
-and each time it crosses a milestone the tokens are split among everyone who contributed.
+**Clean Up the Waters** is a shared, server-wide goal. Every scrap of trash caught by *anyone* counts
+toward the same total. Every 200 pieces, a pool of 250 tokens is paid out automatically, split in
+proportion to what each person contributed that cycle (at least 1 token each), and the count starts
+over.
 
 On a multiplayer server it's a genuine group project. Solo, it's a slow trickle of income for
-catches that would otherwise be junk. The **Old Copper Hook** deliberately raises your trash rate if
+catches that would otherwise be junk. The **Rusted Hook** deliberately raises your trash rate if
 you want to farm it.
 
 ---
 
 ## What quests give you
 
-Beyond tokens, quest rewards are things you can't get any other way:
+Beyond tokens, quests hand out:
 
 - **Fish tanks**, pre-built with themed frame, glass and sand
 - **Tank shape unlocks** — most tank shapes are locked until a quest opens them, and each shape can
   be unlocked by any one of a few different quests, so you're never forced down a single grind
-- **Charms** — the first copy of most charms is a quest reward, which also unlocks it in the shop
-- **Cosmetics and gear** for the tank and the rod
+- **Charms** — claiming a quest that awards a charm also unlocks that charm in the shop
+- **Bait** — worms from First Catch, and Blazed Grub from a couple of Explore quests
 
 Once a shape is unlocked, the shop will also start stocking it, so you can buy more tanks in that
 style. See [Fish Tanks](Fish-Tanks).

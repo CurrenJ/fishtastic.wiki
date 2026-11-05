@@ -48,7 +48,7 @@ Bait comes in three tiers, colour-coded on the tooltip.
 
 ### Super Bait
 
-The two all-purpose premium baits. Crafted only — they never appear in the shop.
+The two all-purpose premium baits. Craft them or find them as treasure — they never appear in the shop.
 
 | Bait | What it's for |
 |---|---|
@@ -65,9 +65,9 @@ so none is a free upgrade.
 | Bait | Favours | Downside | Recipe |
 |---|---|---|---|
 | **Small Fish Bait** | Small species, and puts an extra target on the line | Narrower catch window for the whole session | Worms + red mushroom + brown mushroom |
-| **Calm Bait** | The placid, easy-to-land species | Favoured fish fill the catch bar more slowly | Worms + kelp + seagrass |
+| **Calm Bait** | The placid, easy-to-land species | Favoured fish reel in more slowly | Worms + kelp + seagrass |
 | **Frenzy Bait** | The aggressive, hard-fighting species | Favoured fish move much faster in the minigame | Worms + any two meats |
-| **Trophy Bait** | The biggest species | One fewer target per cast, and favoured fish fill the catch bar at half speed | Worms + two prismarine shards |
+| **Trophy Bait** | The biggest species | One fewer target per cast, and favoured fish reel in at half speed | Worms + two prismarine shards |
 
 All four also turn up in the daily shop.
 
@@ -76,10 +76,11 @@ All four also turn up in the daily shop.
 Worms aren't crafted from dirt — they're farmed.
 
 1. Craft a **Marine Compost** block from a fish and dirt. The fish's quality carries over.
-2. Place it. It works through a wet/dry cycle on its own and is ready in about five minutes.
+2. Place it. It works through a wet/dry cycle on its own and is ready in about five minutes, as long
+   as you stay nearby.
 3. While it's **dry**, right-click to aerate it. There's a one-minute cooldown between turns and a
    limit of five, but each one shortens the wait and adds a worm to the yield.
-4. When it's **ready**, break it to collect your worms (and a little XP).
+4. When it's **ready**, break it to collect your worms (and a little XP). Break it early and you lose it.
 
 Yield scales sharply with the quality of the fish you composted — Common gives 1 worm before
 aeration, Uncommon 3, Rare 6, Epic 12 and Legendary 25. Each compost block is single-use.
@@ -88,30 +89,32 @@ aeration, Uncommon 3, Rare 6, Epic 12 and Legendary 25. Each compost block is si
 
 ## Hooks
 
-Hooks sit in their own slot and wear down over many casts.
+Hooks sit in their own slot and wear down a little each time you land something.
 
 | Hook | Effect |
 |---|---|
-| **Hook** | Bigger catches, less trash. The straightforward upgrade. Crafted from iron and string; 100 uses. |
-| **Old Copper Hook** | Smaller catches, a lot more trash, and **no treasure at all** — but cheap, and trash feeds the server-wide cleanup goal. Crafted from copper and string; 50 uses. |
+| **Iron Hook** | Bigger catches, less trash. The straightforward upgrade. Crafted from iron and string; 100 uses. |
+| **Rusted Hook** | Smaller catches, a lot more trash, and **no treasure at all** — but cheap, and trash feeds the server-wide cleanup goal. Crafted from copper and string; 50 uses. |
+| **Golden Hook** | More treasure, with no change to quality or trash. It can't be crafted: it only turns up as rare treasure. Soft gold wears out fast; 32 uses. |
 
 ---
 
 ## Charms
 
 Charms are the flashy slot. They aren't crafted: most are first earned as a **quest reward**, and
-claiming that quest also unlocks the charm in the **daily shop** so you can buy replacements. They
-wear out faster than hooks (64 uses) — treat one as a run of good fishing, not a permanent upgrade.
+claiming that quest also unlocks the charm in the **daily shop** so you can buy replacements. Some
+also turn up as treasure, though finding one that way doesn't unlock it in the shop. They last 64
+uses — treat one as a run of good fishing, not a permanent upgrade.
 
 | Charm | Effect | First from |
 |---|---|---|
-| **Amethyst Charm** | Stronger bobber lift, for tighter control in the minigame. | Mastery — Catch 100 fish |
-| **Crystal Ball Charm** | Reveals each target's rarity before you land it. | Challenge — 3 Epic-or-better fish |
-| **Four-Leaf Charm** | ×1.5 treasure chance. Stacks with Blazed Grub. | Challenge — 15 treasure items |
-| **Luna Charm** | Fishes as though it's always night, and boosts night-loving species further. | Challenge — Man o' War in a night storm |
-| **Banana Charm** | Favours yellow fish. | Mastery — 25 Bluegill |
-| **Bait Buddy Charm** | 50% chance a catch doesn't use up bait. | Collector — catch a fish on every bait |
-| **Sunset Postcard Charm** | Stretches dusk out by up to a minute while it's in your inventory. | Explorer — 10 sunset-coloured fish at dawn or dusk |
+| **Amethyst Charm** | Stronger bobber lift, for tighter control in the minigame. | Goals — Catch 100 fish |
+| **Crystal Ball Charm** | Reveals each target's rarity before you land it. | Trials — 3 Epic-or-better fish |
+| **Four-Leaf Charm** | ×1.5 treasure chance. Stacks with Blazed Grub. | Trials — 15 treasure items |
+| **Luna Charm** | Fishes as though it's always night, and boosts night-loving species further. | Trials — Man o' War in a night storm |
+| **Banana Charm** | Favours yellow fish. | Goals — 25 Bluegill |
+| **Bait Buddy Charm** | 50% chance a catch doesn't use up bait. | Collect — catch a fish on every bait |
+| **Sunset Postcard Charm** | Stretches dawn and dusk by up to a minute while it's in your inventory. | Explore — 10 sunset-coloured fish at dawn or dusk |
 | **Angler's Almanac** | Shows the species most likely to bite in your current conditions. | Shop, always in the pool |
 | **Little Fish Box** | Automatically bundles your catches into Piles of Fish as you land them. | Shop, always in the pool |
 
@@ -121,6 +124,7 @@ equipped in the rod.
 
 ### Storm Charm
 
-The **Storm Charm** isn't a rod charm — it's a stackable, single-use item from the shop that summons
-a thunderstorm for five minutes. Handy when a quest or a species you want demands weather that isn't
-coming on its own. It won't work underground, or where the weather is locked.
+The **Storm Charm** is a stackable, single-use item from the shop that summons a thunderstorm for five
+minutes. Hold right-click to charge it, or put it in the rod's charm slot and it fires on your next
+cast. Handy when a quest or a species you want demands weather that isn't coming on its own. It won't
+work in a dimension without weather, where the weather is locked, or during a thunderstorm.

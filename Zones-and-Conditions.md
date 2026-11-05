@@ -20,8 +20,9 @@ No bait, charm or luck gets around it. If you want a cave fish, you go into a ca
 | **Nether** | Any Nether biome. Lava fishing (bring the Obsidian rod ;). |
 
 Zones stack. A mountain stream is River *and* High Altitude at once, so it draws from both pools.
-An underground pool is River and Cave. That's why moving a hundred blocks can completely change what
-you're catching.
+An underground pool under ordinary land is Cave only, and also counts as River only in a river biome.
+Ocean biomes skip the depth and altitude checks, so a deep trench is still ocean fishing. That's why
+moving a hundred blocks can completely change what you're catching.
 
 <details>
 <summary>Spoiler: a taste of what lives where</summary>
@@ -48,11 +49,12 @@ Inside a zone, four more things shift the odds:
 
 - **Time of day** — dawn, day, dusk, night
 - **Weather** — clear, rain, snow, thunder
-- **Moon phase** — for a handful of species that care
+- **Moon phase** — for a handful of species that care, and only on a clear night
 - **Biome** — beyond the zone itself, some fish favour particular biomes
 
-None of these lock a fish out; they make it more or less likely. A species' encyclopedia entry lists
-its conditions, with a status pip showing which ones you're currently meeting.
+None of these lock a fish out; they make it more or less likely. Once you've learned a species'
+habits, its encyclopedia entry rates each condition, marks the ones you're meeting right now and tells
+you how good your current spot is.
 
 ### Primary and secondary conditions
 
@@ -75,7 +77,7 @@ them together. That's where the big jumps come from.
 A few pieces of gear cheat the weather and the clock for you:
 
 - **Luna Charm** — fishes as though it's night, wherever the sun actually is
-- **Sunset Postcard Charm** — stretches dusk out by up to a minute, from anywhere in your inventory
+- **Sunset Postcard Charm** — stretches dawn and dusk by up to a minute, from anywhere in your inventory
 - **Storm Charm** — summons a five-minute thunderstorm on demand, single use
 - **Angler's Almanac** — tells you which species are most likely to bite right now, so you can check
   whether your setup is actually working

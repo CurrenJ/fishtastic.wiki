@@ -1,7 +1,9 @@
 # Fish Encyclopedia
 
-The encyclopedia is your collection log and your field guide in one. Press **`K`**, or craft a
-**Fishopedia** (a book and a gold ingot) and use it.
+The encyclopedia is your collection log and your field guide in one. Press **`K`**, or use a
+**Fishopedia**. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (a book
+and a fish), then craft that on its own. Crafting a book on its own turns it into the next of the
+three: Quest Book, Fishopedia, Leaderboards Book.
 
 It lists every species in the mod. Ones you've never caught show as `???` — the roster tells you how
 much is left to find without telling you what it is. (A few unlisted oddities don't appear at all
@@ -17,26 +19,29 @@ at a time:
 | Section | What it tells you |
 |---|---|
 | **Name** | What the thing you keep catching actually is |
-| **Stats** | How common it is and how big it runs |
-| **Types** | Which fish families it belongs to — which tells you which specialist bait targets it |
-| **Spawn Conditions** | Its times, weather, moon and biome preferences, with a pip showing which you're meeting right now |
-| **Lore** | A written entry about the species |
-| **Zones** | Where it can be caught — visible from the start, so you're never hunting blind |
-| **Records** | Your best, your catch count, and the current server best |
+| **Size** | How big it runs and how it fights, plus your best and the current server best |
+| **Bait** | Which baits favour it |
+| **Habits** | Its times, weather, moon and biome preferences, with a verdict on how good your current spot is |
+| **Notes** | A written entry about the species |
+
+Its **zones** are visible from the start, so you're never hunting blind. Complete an unlisted species'
+hidden quest, or every section of any other species, and you can **bond** with it as a companion: see
+the [FAQ](FAQ).
 
 Clicking a fish in a quest's reward or objective display jumps straight to its entry.
 
-Each section unlocks at its own catch count, and every species sets its own thresholds — a common
-bluegill gives up its secrets quickly, a rare one makes you work. Unlocking a section pays a small
-**token** reward the first time, so filling out the book funds your shopping.
+Each section unlocks at its own catch count, set by how rare the species is. A very rare fish opens
+up within a few catches, while an abundant one can take up to 50. Each section also has a small
+**token** reward waiting (8 tokens per species). Press **Claim** to collect it, so filling out the book
+funds your shopping.
 
 ---
 
 ## How to use it
 
-The encyclopedia is the answer to "where do I find X?" Open the entry, read its **Zones** to know
-where to go, then read its **Spawn Conditions** to know when. The condition pips light up when your
-current situation matches, so you can stand at the water and check whether you're actually set up
+The encyclopedia is the answer to "where do I find X?" Open the entry, and its **How to catch** tab
+shows where to go and, once you've learned its habits, when. Conditions are marked when your current
+situation matches, so you can stand at the water and check whether you're actually set up
 right — including the effects of any charm you're wearing.
 
 Working the other way round is just as useful: if you keep catching something you don't want, check
@@ -47,7 +52,7 @@ its entry to learn what conditions you're accidentally satisfying.
 ## Progress
 
 The Fishopedia item's tooltip tracks how many species you've discovered out of the total, and the
-book flags itself when you have a new section waiting to be unlocked.
+book flags itself when you have a reward waiting to be claimed.
 
 Collecting species is also its own quest track — see [Quests and the Shop](Quests-and-Shop) for the
-Collector quests, which ask for every species in a zone.
+Collect quests, which ask for every species in a zone.

@@ -92,7 +92,7 @@ add to the cluster or another segment of kelp.
 Some items hang from the tank's lid instead: chains, lanterns, pointed dripstone, hanging roots,
 spore blossoms, weeping vines, glow berries and pale hanging moss.
 
-**Custom cosmetics** come from the shop and from quests, and they're the real showpieces: treasure
+**Custom cosmetics** come from the shop, and they're the real showpieces: treasure
 chests, castle ruins, coral reefs, trees, gazebos, lamps in a range of materials, fence arches in
 every wood, campfires, mossy boulders, leaf litter. Some span several cells and place as one rigid
 structure, oriented to the way you're facing.

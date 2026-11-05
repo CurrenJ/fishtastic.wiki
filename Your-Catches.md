@@ -17,7 +17,7 @@ Quality does three things:
   species. Landing a Legendary is meant to feel earned.
 - **Value.** Quests, records and Marine Compost all care about quality.
 
-Bait is the main lever on quality — **Gummy Worms** most of all — with the **Hook** adding a further
+Bait is the main lever on quality — **Gummy Worms** most of all — with the **Iron Hook** adding a further
 nudge. See [Rod Gear](Rod-Gear).
 
 ---
@@ -25,8 +25,9 @@ nudge. See [Rod Gear](Rod-Gear).
 ## Size
 
 Fish are measured in centimetres, shown on the tooltip. Size is rolled per catch around the
-species' natural range and pushed upward by quality, so a Legendary specimen of a small species can
-still out-measure a Common specimen of a big one.
+species' natural range and pushed upward by quality, in proportion to that species' own size. A
+Legendary averages about 1.6× the size of a Common of the same species, so a Legendary tetra is a very
+big tetra, not a pike.
 
 Size matters for three reasons: some quests demand a minimum, your personal and server bests are
 tracked per species, and a fish is displayed **at true scale** in a tank — a genuine monster looks
@@ -36,10 +37,20 @@ like one.
 
 ## Treasure
 
-Some targets in a session are treasure chests rather than fish, drawn from the usual fishing
-treasure. **Blazed Grub** turns half of every session into treasure hunting; the **Four-Leaf Charm**
-multiplies whatever rate you already have by 1.5. The **Old Copper Hook** rules treasure out
-entirely.
+Some targets in a session are treasure chests rather than fish. Treasure rolls a quality just like a
+fish does, and the quality decides what's inside:
+
+| Quality | What you can find |
+|---|---|
+| **Common** | Worms, or sometimes trash |
+| **Uncommon** | Copper Fishing Rod, Rusted Hook, Little Fish Box, Angler's Almanac, specialist bait |
+| **Rare** | Enchanted book, Iron Hook, Golden Hook, Gummy Worms, Blazed Grub |
+| **Epic** | Amethyst, Crystal Ball, Four-Leaf, Luna or Banana Charm |
+| **Legendary** | A stack of fish tanks with randomly rolled materials and shape |
+
+**Blazed Grub** turns half of every session into treasure hunting; the **Golden Hook** adds to your
+treasure chance, and the **Four-Leaf Charm** multiplies the total by 1.5. The **Rusted Hook** rules
+treasure out entirely.
 
 ---
 
@@ -52,8 +63,8 @@ Some casts pull up **Sea Glass**, an **Old Tire**, or **Plastic Litter**. It isn
 - Trash processes into useful materials: sea glass smelts into glass, an old tire smelts into coal,
   and plastic litter cuts into string.
 
-Fishing with **no bait** produces a great deal of trash — that's the nudge to load bait. The **Hook**
-reduces trash, the **Old Copper Hook** deliberately increases it if you're farming the cleanup goal.
+Fishing with **no bait** produces a great deal of trash — that's the nudge to load bait. The **Iron
+Hook** reduces trash, the **Rusted Hook** deliberately increases it if you're farming the cleanup goal.
 
 ---
 
@@ -73,13 +84,13 @@ Every landed fish also drops a little XP.
 
 ## Pile of Fish
 
-A **Pile of Fish** bundles many fish into one slot — the sane way to carry a haul home. It behaves
-like a bundle in your inventory: drop fish onto it to stuff them in, and double-click a fish to
-sweep every matching fish in the screen into one pile.
+A **Pile of Fish** bundles many fish into one slot — the sane way to carry a haul home. Pick up a fish
+and click it onto another to start one. It behaves like a bundle in your inventory: drop fish onto it
+to stuff them in, and double-click a fish to sweep every matching fish in the screen into one pile.
 
 - Right-click a tank while holding a pile to drop its top fish in; shift-right-click the tank to
   pull the top fish back out into the pile.
-- Right-click a solid block while holding a pile (or a single fish) to start a **Fish Pile** on the
+- Right-click the top of a solid block while holding a pile (or a single fish) to start a **Fish Pile** on the
   ground — a stack of fish you can keep adding to one at a time. Shift-right-click it to take one
   back.
 - The **Little Fish Box** charm does the bundling for you as you catch, from anywhere in your
@@ -96,8 +107,8 @@ It's the sane way to store a big collection, and hoppers feed it.
 
 ## Records
 
-Your catches are tracked permanently by the server. Each species' encyclopedia entry shows **your
-best**, **how many you've caught**, and the **server best** with the name of whoever holds it.
+Your catches are tracked permanently by the server. Once its size section is open, each species'
+encyclopedia entry shows **your best** and the **server best**, alongside how many you've caught.
 
-Run `/fishtastic` to open the **Leaderboard** — your catch counts and biggest catches per species,
+Press `L`, use a **Leaderboards Book** or run `/fishtastic` to open the **Leaderboards** — your catch counts and biggest catches per species,
 and the top anglers and biggest fish across the whole server.
