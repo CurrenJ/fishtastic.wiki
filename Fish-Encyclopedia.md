@@ -1,6 +1,6 @@
 # Fish Encyclopedia
 
-Press `K` or use a **Fishopedia**. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (book + fish), then craft that on its own. Crafting a book on its own turns it into the next one: Quest Book, Fishopedia, Leaderboards Book.
+Use a **Fishopedia** item to open a fish field guide. Your first Copper Fishing Rod gives you one. To craft one, make a **Quest Book** (book + fish), then craft that on its own. Crafting a book on its own turns it into the next one: Quest Book, Fishopedia, Leaderboards Book.
 
 Species you haven't caught show as `???`. A few unlisted species don't appear until you catch one.
 
